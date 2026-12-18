@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,out_y=1 during 70ns-80ns window (T08: reset=0 enable=1 input_a=1 input_b=1),out_y=1 at 80ns,Pass,Verified in EPWave waveform and SIMULATION_REPORT.md
+T02,Missing or empty input,out_y=x at 170ns (propagates X without silent substitution when input_b=X),out_y=x at 170ns,Pass,Verified in synthetic MISS vector and simulation log
+T03,Constraint violation,out_y=0 across 80ns-160ns window (T09-T16: active-high reset=1 overrides enable=1),out_y=0 across 80ns-160ns,Pass,Verified in EPWave waveform and SIMULATION_REPORT.md
